@@ -13,6 +13,7 @@
 * Or actually, could we calculate the EMA correclty with only distinct values, so that we store only one row for each combination of values?
 
 # Kafka
+- How to deal with data coming in out of order or delayed?
 
 # Data processing
 
