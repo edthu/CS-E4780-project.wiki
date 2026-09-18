@@ -17,5 +17,5 @@
 # Data processing
 
 # UI
-* Streamlit would probably be the most simple
+* [Streamlit](https://streamlit.io) would probably be the most simple
 * Could also use React and some chart library like chart.js, but maybe we want to "mennä sieltä mistä aita on matalin" because UI is not the main point in this project.
