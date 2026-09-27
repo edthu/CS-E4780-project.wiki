@@ -16,7 +16,15 @@
 - How to deal with data coming in out of order or delayed?
 
 # Data processing
+- Currently everything is in Topics and gets processed in Kafka Streams
 
 # UI
 * [Streamlit](https://streamlit.io) would probably be the most simple
 * Could also use React and some chart library like chart.js, but maybe we want to "mennä sieltä mistä aita on matalin" because UI is not the main point in this project.
+
+# Performance evaluation (from assignment)
+- Correctness
+  - Mock data and test if calculations work?
+  - Compare against a graph from a real platform?
+- Scalability
+  - Track resource utilization for containers
