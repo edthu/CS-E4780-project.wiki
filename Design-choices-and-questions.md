@@ -14,6 +14,7 @@
 
 # Kafka
 - How to deal with data coming in out of order or delayed?
+Transactions should go to UI/client asap, probably more important to get them out than wait for some missing ones. EMA gets calculated only after the window closes. Events might come in for the old window after it closes. This might affect the buy/sell alerts.
 
 # Data processing
 - Currently everything is in Topics and gets processed in Kafka Streams
