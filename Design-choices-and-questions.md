@@ -12,6 +12,10 @@
 
 * Or actually, could we calculate the EMA correclty with only distinct values, so that we store only one row for each combination of values?
 
+* The entire cleaned data is currently stored in an intemediate file, and read from there by the producer. In a real situation, we would want to push the data to the producer as soon as possible. 
+
+* So maybe we should simulate this so that we ingest each data row in the csv to the producer at the timestamp. This needs some time acceleration functionality for testability.
+
 # Kafka
 - How to deal with data coming in out of order or delayed?
 Transactions should go to UI/client asap, probably more important to get them out than wait for some missing ones. EMA gets calculated only after the window closes. Events might come in for the old window after it closes. This might affect the buy/sell alerts.
