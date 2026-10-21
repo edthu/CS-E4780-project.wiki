@@ -40,6 +40,8 @@ results directly
 interpretable
 (Section 3.4 of the
 project description).
+  - Show peak rates / average rates for symbols
+  - Write something about how that influences design
 
 - Well-architected
 system design that
