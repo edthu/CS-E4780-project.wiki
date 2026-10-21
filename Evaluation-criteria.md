@@ -6,6 +6,7 @@ advisories for all
 subscribed symbols,
 with no significant
 issues.
+  - Verify this with tests
 
 - Processes the entire
 week of data
@@ -13,6 +14,7 @@ smoothly, sustaining
 high throughput
 with low and stable
 latency
+  - Add the entire week of data and test throughput
 
 - Scales effectively
 across all exchanges
