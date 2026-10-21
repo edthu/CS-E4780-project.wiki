@@ -82,3 +82,6 @@ with a strong focus
 on dataset analysis.
 Follows the template
 and page limit.
+
+# Other things to do before submission
+- [ ] Make README human readable
